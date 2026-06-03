@@ -1,69 +1,107 @@
-# Prerequisites
-*.d
+# ============================================================
+# CREDENCIAIS — NUNCA COMMITAR
+# ============================================================
+credentials.h
+secrets.h
+*.secret
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-*.so.*
-
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# Build directories
+# ============================================================
+# ARDUINO IDE — BUILD ARTIFACTS
+# ============================================================
+# Arduino IDE 1.x
 build/
-Build/
-build-*/
 
-# CMake generated files
-CMakeFiles/
-CMakeCache.txt
-cmake_install.cmake
-Makefile
-install_manifest.txt
-compile_commands.json
+# Arduino IDE 2.x (usa pasta temporária do sistema, mas por garantia)
+export/
 
-# Temporary files
-*.tmp
-*.log
-*.bak
+# Binários compilados
+*.bin
+*.elf
+*.hex
+*.map
+*.eep
+
+# ============================================================
+# PLATFORMIO (caso migre no futuro)
+# ============================================================
+.pio/
+.pioenvs/
+.piolibdeps/
+.pio/build/
+.pio/libdeps/
+
+# ============================================================
+# ESP32 / ESPRESSIF ESPECÍFICO
+# ============================================================
+# ESP-IDF
+sdkconfig
+sdkconfig.old
+dependencies.lock
+
+# Partitions e OTA
+*.bin.gz
+partitions.csv.bak
+
+# ============================================================
+# IDEs E EDITORES
+# ============================================================
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains (CLion)
+.idea/
+cmake-build-*/
+
+# Eclipse / Sloeber
+.metadata/
+Debug/
+Release/
+*.cproject
+*.project
+.cproject
+.settings/
+boards.sloeber.txt
+platform.sloeber.txt
+
+# Vim
 *.swp
+*.swo
+*~
 
-# vcpkg
-vcpkg_installed/
+# ============================================================
+# SISTEMAS OPERACIONAIS
+# ============================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
 
-# debug information files
-*.dwo
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
 
-# test output & cache
-Testing/
-.cache/
+# Linux
+*~
+
+# ============================================================
+# LOGS E DEBUG
+# ============================================================
+*.log
+debug.cfg
+debug.svd
+debug_custom.json
+
+# ============================================================
+# MISCELÂNEA
+# ============================================================
+# Backups de editors
+*.bak
+*.orig
+*.tmp
+
+# Node (se usar alguma tool JS de automação)
+node_modules/
